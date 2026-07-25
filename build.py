@@ -338,6 +338,10 @@ body {
 .topic-Recursion { background: #FCE4EC; color: #AD1457; }
 .topic-Patterns { background: #ECEFF1; color: #455A64; }
 .topic-Numbers { background: #F5F5F5; color: #616161; }
+.topic-Trees { background: #F1F8E9; color: #33691E; }
+.topic-Dynamic-Programming { background: #EFEBE9; color: #4E342E; }
+.topic-Bit-Manipulation { background: #E0F2F1; color: #00695C; }
+.topic-Math { background: #FBE9E7; color: #D84315; }
 
 .card-actions {
     display: flex;
